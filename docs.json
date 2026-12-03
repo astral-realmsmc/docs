@@ -142,7 +142,7 @@
             "item": "Divers",
             "icon": "puzzle-piece",
             "pages": [
-              "other_fonctionnality/pets",
+              "les-familiers",
               "other_fonctionnality/pass",
               "other_fonctionnality/tags",
               "other_fonctionnality/collections",
