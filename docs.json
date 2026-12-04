@@ -43,37 +43,33 @@
       },
       {
         "tab": "SMP",
-        "groups": [
+        "pages": [
           {
-            "group": "SMP",
+            "group": "Les dimensions",
             "pages": [
-              {
-                "group": "Les dimensions",
-                "pages": [
-                  "world/spawn",
-                  "world/world",
-                  "world/marais_tropical"
-                ]
-              },
-              {
-                "group": "Les villes",
-                "pages": [
-                  "town/introduction",
-                  "empires",
-                  "town/roles",
-                  "town/members",
-                  "town/bank",
-                  "town/settings",
-                  "town/souszone",
-                  "warps-teleporteurs",
-                  "town/commande",
-                  "town/lock",
-                  "town/ase",
-                  "town/hdb"
-                ]
-              }
+              "world/spawn",
+              "world/world",
+              "world/marais_tropical"
             ]
-          }
+          },
+          {
+            "group": "Les villes",
+            "pages": [
+              "town/introduction",
+              "empires",
+              "town/roles",
+              "town/members",
+              "town/bank",
+              "town/settings",
+              "town/souszone",
+              "warps-teleporteurs",
+              "town/commande",
+              "town/lock",
+              "town/ase",
+              "town/hdb"
+            ]
+          },
+          "smp"
         ]
       },
       {
