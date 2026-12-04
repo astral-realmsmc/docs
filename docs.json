@@ -42,34 +42,54 @@
         ]
       },
       {
-        "tab": "Univers",
+        "tab": "SMP",
+        "groups": [
+          {
+            "group": "SMP",
+            "pages": [
+              {
+                "group": "Les dimensions",
+                "pages": [
+                  "world/spawn",
+                  "world/world",
+                  "world/marais_tropical"
+                ]
+              },
+              {
+                "group": "Les villes",
+                "pages": [
+                  "town/introduction",
+                  "empires",
+                  "town/roles",
+                  "town/members",
+                  "town/bank",
+                  "town/settings",
+                  "town/souszone",
+                  "warps-teleporteurs",
+                  "town/commande",
+                  "town/lock",
+                  "town/ase",
+                  "town/hdb"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "RPG",
         "icon": "earth-europe",
         "menu": [
           {
-            "item": "Dimensions",
-            "icon": "earth-americas",
+            "item": "Classes",
+            "icon": "wand-magic-sparkles",
             "pages": [
-              "world/spawn",
-              "world/world",
-              "world/marais_tropical"
-            ]
-          },
-          {
-            "item": "Villes",
-            "icon": "city",
-            "pages": [
-              "town/introduction",
-              "empires",
-              "town/roles",
-              "town/members",
-              "town/bank",
-              "town/settings",
-              "town/souszone",
-              "town/commande",
-              "town/lock",
-              "town/ase",
-              "town/hdb",
-              "warps-teleporteurs"
+              "class/introduction",
+              "class/firemage",
+              "class/knight",
+              "class/priest",
+              "pugiliste",
+              "archer"
             ]
           },
           {
@@ -98,18 +118,6 @@
         "tab": "Progression",
         "icon": "chart-line",
         "menu": [
-          {
-            "item": "Classes",
-            "icon": "hat-wizard",
-            "pages": [
-              "class/introduction",
-              "class/firemage",
-              "class/knight",
-              "class/priest",
-              "pugiliste",
-              "archer"
-            ]
-          },
           {
             "item": "Métiers",
             "icon": "hammer",
