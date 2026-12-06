@@ -4,17 +4,22 @@ description: Liste des commandes concernant les villes
 icon: terminal
 ---
 
+`/v` est l'alias de `/ville`.+
+
 ---
 
 ### 🏙️ Gestion de la ville
 
-- `/v create` : créer une ville
+- `/v` : ouvrir le menu de gestion de la ville
+- `/v create [nom]` : créer une ville _(1 chunk au départ)_
+- `/v join [nom]` : rejoindre une ville _(depuis le Tutoriel uniquement)_
 - `/v disband` : supprimer la ville
 - `/v info [nom]` : afficher les informations d'une ville
 - `/v rename [nom]` : renommer la ville
 - `/v select` : sélectionner une ville
-- `/v transfer [pseudo]` : transférer la propriété&#x20;
+- `/v transfer [pseudo]` : transférer la propriété
 - `/v logs` : ouvrir les logs de la ville
+- `/v locations` : gérer ses locations _(côté locataire)_
 
 ---
 
@@ -30,23 +35,23 @@ icon: terminal
 - `/v leave` : quitter la ville
 - `/v kick [pseudo]` : expulser un joueur
 - `/v ban [pseudo]` : bannir un joueur
-- `/v ban` : menu des joueurs bannis
 - `/v unban [pseudo]` : débannir un joueur
+- `/v bans` : ouvrir le menu des joueurs bannis
 
 ---
 
 ### 💬 Communication
 
-- `/v chat` : activer/désactiver le chat de ville
-- `/v broadcast` : faire une annonce
-- `/v motd` : modifier le message d’arrivée
+- `/v chat [message]` : activer/désactiver le chat de ville, ou y écrire un message
+- `/v broadcast [message]` : faire une annonce dans la ville
+- `/v motd` : modifier le message d'arrivée
 
 ---
 
 ### 🌍 Claims
 
-- `/v claim` : claim un chunk
-- `/v autoclaim` : claim automatiquement
+- `/v claim` : claim le chunk où l'on se trouve _(500 chunks maximum)_
+- `/v autoclaim` : claim automatiquement les chunks parcourus
 - `/v unclaim` : retirer un claim
 - `/v view` : visualiser les claims et sous-zones
 
@@ -61,12 +66,12 @@ icon: terminal
 
 ### 📍 Téléportation & warps
 
-- `/v spawn` ou `/vs` : se téléporter au spawn
+- `/v spawn` ou `/vs` _(ou /v home)_ : se téléporter au spawn de la ville
+- `/v setspawn` : définir le spawn de la ville
+- `/vw` ou `/pw` : ouvrir le menu des warps. Clic gauche pour s'y téléporter, clic droit pour le mettre en favori.
 - `/v setwarp [nom]` ou `/vw set [nom]` : créer un warp
 - `/v delwarp [nom]` ou `/vw del [nom]` : supprimer un warp
-- `/vw info [nom]` : redirige vers le menu `/v info [nom de la ville]`
-- `/vw` ou `/pw`: ouvrir le menu des warps. Clique gauche pour s'y téléporter, clique droit pour le mettre en favoris.
-- `/vw set`: permet de définir le point de spawn d'un warp.
+- `/vw info [nom]` : rediriger vers le menu `/v info [nom de la ville]`
 
 ---
 
@@ -74,17 +79,17 @@ icon: terminal
 
 - `/v bank` : ouvrir la banque
 - `/v balance` : voir le solde
-- `/v deposit` : déposer de l'argent
-- `/v withdraw` : retirer de l'argent
+- `/v deposit [montant]` : déposer de l'argent _(nombre entier supérieur à 0)_
+- `/v withdraw [montant]` : retirer de l'argent
 
 ---
 
 ### 🧱 [Sous-zones](https://wiki.astralrealms.fr/town/souszone)
 
-- `/v zone` : menu des sous-zones
+- `/v zone` : ouvrir le menu des sous-zones
 - `/v zone create` : créer une sous-zone
 - `/v zone invite [zone] [pseudo]` : inviter dans une sous-zone
-- `/v zone kick [zone] [pseudo]` : expulser d’une sous-zone
+- `/v zone kick [zone] [pseudo]` : expulser d'une sous-zone
 - `/v zone delete [zone]` : supprimer une sous-zone
 
 ---
