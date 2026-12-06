@@ -92,7 +92,7 @@
             "item": "Donjons",
             "icon": "dungeon",
             "pages": [
-              "dungeon/introduction",
+              "introduction",
               "dungeon/creeper_forest",
               "dungeon/cactus_canyon",
               "jungle-sinistre"
