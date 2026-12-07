@@ -8,54 +8,88 @@ icon: keyboard
 
 -`/menu` : ouvrir le menu principal\
 -`/boutique` : ouvrir le menu de la boutique\
--`/parametres` _(ou /settings)_ : ouvrir le menu des paramètres
+-`/parametres` : ouvrir le menu des paramètres
 
 ## 🌍 Mondes
 
--`/dimension` _(ou /dimensions, /monde)_ : ouvrir le menu des dimensions\
--`/spawn` _(ou /s)_ : se téléporter au spawn\
--`/construction` _(ou /build)_ : se téléporter dans la dimension construction\
--`/ressource` : se téléporter dans la dimension ressource\
--`/nether` : se téléporter dans la dimension nether _(rang Paysan requis)_\
--`/end` : se téléporter dans la dimension ender _(rang Chevalier requis)_\
--`/rtp` : se téléporter aléatoirement dans le monde actuel _(⏳ 20 minutes par monde)_\
--`/whereami` : savoir sur quel serveur construction on se trouve\
--`/tpa [pseudo]` : envoyer une demande de téléportation pour se téléporter à un joueur\
--`/tpahere [pseudo]` : envoyer une demande de téléportation pour faire venir un joueur sur soi\
--`/tpyes` : accepter la demande de téléportation\
+-`/dimension` : ouvre le menu des dimensions\
+-`/spawn` _(ou /s)_ : téléporter au spawn\
+-`/build` : téléporter dans la dimension construction\
+-`/ressource` : téléporter dans la dimension ressource\
+-`/nether `: téléporter dans la dimension nether\
+-`/end` : téléporter dans la dimension ender\
+-`/rtp` : téléporter aléatoirement\
+-`/tpa ` : envoyer une demande de téléportation pour se téléporter à quelqu'un\
+-`/tpahere` : envoyer une demande de téléportation pour téléporter à quelqu'un sur soi\
+-`/tpyes`: accepter la demande de téléportation\
 -`/tpno` : refuser la demande de téléportation\
--`/sethome [nom]` : créer un home\
--`/home [nom]` _(ou /h)_ : se téléporter à un home\
--`/delhome [nom]` : supprimer un home
+-`/sethome` 'nom' : créer un home\
+-`/home` _(ou /h)_ 'nom' : téléporter à un home\
+-`/delhome` 'nom' : supprimer le home
 
 ## 🏠 Ville
 
--`/v` _(ou /ville)_ : ouvrir le menu de gestion de la ville\
--`/v create [nom]` : créer une ville\
--`/v join [nom]` : rejoindre une ville _(depuis le Tutoriel uniquement)_\
--`/v spawn` ou `/vs` : se téléporter au spawn de la ville\
--`/vw` ou `/pw` : ouvrir le menu des warps de ville
+-`/v create` : créer une ville\
+-`/v disband` : supprimer la ville\
+-`/v info [nom]` : afficher les informations d'une ville\
+-`/v rename [nom]` : renommer la ville\
+-`/v player [pseudo]` : afficher les informations d'un joueur\
+-`/v invite [pseudo]` : inviter un joueur à sa ville\
+-`/v cancel [pseudo]` : annuler l'invitation d'un joueur\
+-`/v accept` : accepter l'invitation\
+-`/v decline`: refuser l'invitation\
+-`/v spawn` ou `/vs` : se téléporter au point de spawn\
+-`/v select` : sélectionner une ville\
+-`/v kick [pseudo]`: expulser un joueur de la ville\
+-`/v ban [pseudo]` : bannir un joueur de la ville\
+-`/v bans` : voir la liste des joueurs bannis de la ville\
+-`/v unban [pseudo]` : débannir un joueur de la ville\
+-`/v leave` : quitter la ville\
+-`/v transfer [pseudo]` : transférer la priorité\
+-`/v members` : ouvrir le menu des membres\
+-`/v online` : montrer les membres en ligne\
+-`/v chat` : activer/désactiver le chat de ville\
+-`/v claim` : claim le chunk\
+-`/v autoclaim` : claim automatiquement les chunks où l'on se situe\
+-`/v unclaim` : unclaim le chunk\
+-`/v settings` : ouvrir le menu des paramètres\
+-`/v view` : visualiser les claims et sous zone\
+-`/v roles` : ouvrir le menu des rôles\
+-`/v broadcast` : faire une annonce dans la ville\
+-`/v motd` : modifier le message d'arrivée dans la ville\
+-`/v logs`: ouvrir le menu des logs de ville.\
+-`/v setwarp [nom]` ou `/vw set [nom]` : créer un warp de ville et définir le point de téléportation\
+-`/v delwarp [nom]` ou `/vw del [nom]` : supprimer le warp de ville\
+-`/vw set`: permet de définir le point de spawn d'un warp.\
+-`/vw info [nom]` : redirige vers le menu `/v info [nom de la ville]`\
+-`/v bank` : ouvrir la banque de la ville sélectionnée\
+-`/v balance`: avoir le solde de sa ville\
+-`/v deposit` : déposer de l'argent\
+-`/v withdraw` : retirer de l'argent\
+-`/v zone` : ouvrir le menu des sous zones\
+-`/v zone create` : crée une sous zone\
+-`/v zone invite [nom de la sous zone] [pseudo]` : inviter un joueur dans la sous zone\
+-`/v zone kick  [nom de la sous zone] [pseudo]` : expulser un joueur de la sous zone\
+-`/v zone delete [nom de la sous zone]` : supprimer la sous zone
 
-_La liste complète des commandes de ville se trouve sur la page&#x20;_[_commandes de ville_](https://wiki.astralrealms.fr/town/commande)_. Pour plus d'informations concernant les&#x20;_[_villes_](https://wiki.astralrealms.fr/town/introduction)_, consulte la page dédiée._
+_Pour plus d'informations concernant les&#x20;_[_villes_](https://wiki.astralrealms.fr/town/introduction)_, consulte la page dédiée._
 
 ## 🗼Tour dimensionnelle & Donjon
 
 ### Commandes communes
 
--`/party create` : créer un groupe _(4 joueurs maximum en donjon, 2 dans la Tour)_\
--`/party invite [pseudo]` : inviter un joueur dans son groupe\
+-`/party create` : Créer un groupe\
+-`/party invite` \[pseudo] : inviter un joueur dans son groupe\
 -`/party accept` : accepter l'invitation\
 -`/party decline` : refuser l'invitation\
 -`/party leave` : quitter le groupe\
--`/party kick [pseudo]` : expulser un joueur de son groupe\
--`/party transfer [pseudo]` : transférer la propriété du groupe\
--`/party disband` : dissoudre le groupe
+-`/party kick` : expulser un joueur de son groupe\
+-`/party transfer :` transférer la propriété du groupe\
+-`/party disband :` dissoudre le groupe
 
 ### 🗼 Tour
 
 -`/tour` : ouvrir le menu de la tour\
--`/classe` _(ou /class)_ : ouvrir le menu des classes
-
 _Pour plus d'informations concernant la&#x20;_[_tour dimensionnelle_](https://wiki.astralrealms.fr/tower/introduction)_, consulte la page dédiée._
 
 ### 🌀 Donjon
@@ -68,82 +102,74 @@ _Pour plus d'informations concernant les&#x20;_[_Donjons_](https://wiki.astralre
 ## 💵 Economie
 
 -`/money` : voir son solde\
--`/baltop` : voir le classement des 10 joueurs les plus riches\
--`/pay [pseudo] [montant]` : payer un joueur\
--`/ah` : ouvrir le menu de l'hôtel de ventes\
--`/ah sell [prix] [quantité]` : vendre l'item de sa main _(taxe de 1 %)_\
--`/ah average` : voir le prix moyen de l'item de sa main\
--`/ah transactions` : voir l'historique de ses achats et de ses ventes\
--`/ps recap` : voir le récapitulatif de ses boutiques joueurs\
--`/auction` ou `/enchere` : participer à l'enchère nocturne ou voir l'heure de la prochaine
+-`/baltop` : voir le classement top 10\
+-`/pay` \[pseudo] \[montant] : payer un joueur\
+-`/ah` : ouvrir le menu de l'ah\
+-`/ah sell` \[prix] \[quantité] : vendre l'item de sa main
 
 ## 💪 Progression
 
--`/rang` _(ou /rangs)_ : ouvrir le menu des rangs\
--`/mission` _(ou /missions)_ _\[eco/farmer/fisherman/hunter/jobs-level/lumberjack/miner/other/player-level]_ : ouvrir le menu des missions du rang actuel, ou d'une catégorie spécifique\
+-`/rang` : ouvrir le menu des rangs\
+-`/missions` _\[eco/farmer/fisherman/hunter/jobs-level/lumberjack/miner/other/player-level]_ : ouvrir le menu des missions pour une catégorie spécifique\
 -`/metier` ou `/jobs` : ouvrir le menu des métiers\
--`/jobs info` : afficher le récapitulatif détaillé des métiers\
--`/jobs claim` : récupérer les récompenses disponibles des niveaux de métier\
--`/parchemin` : ouvrir le menu des parchemins, permettant de voir les récompenses pour chaque rareté\
+-`/jobs claim` : récupérer les récompenses disponibles des niveaux de métier\`
+-`/parchemins` : ouvrir le menu des parchemins, permettant de voir les récompenses pour chaque rareté\
 -`/rewards` : ouvrir le menu des récompenses journalières et des temps de jeu\
--`/vote` : ouvrir le menu des votes et récupérer ses clés de vote\
--`/pass` : ouvrir le pass _(45 paliers, quêtes journalières et hebdomadaires)_\
--`/parrainage` : ouvrir le menu du parrainage\
--`/recipes` ou `/recettes` : ouvrir le menu des recettes
+-`/votes` :  ouvrir le menu des votes
+-`/recipes` ou `/recettes`: ouvrir le menu des recettes
 
 ## 🎤 Social
 
--`/msg [pseudo] [message]` : envoyer un message à un joueur\
--`/r [message]` : répondre au dernier message privé reçu\
+-`/msg [pseudo]` : envoyer un message à un joueur\
 -`/ignore [pseudo]` : ignorer un joueur\
--`/ignore` : ouvrir la liste des joueurs que tu ignores\
--`/unignore [pseudo]` : ne plus ignorer un joueur\
+-`/ignore` : menu des joueurs que tu ignores\
+-`/unignore [pseudo]` : désignorer un joueur\
 -`/togglepm` : activer/désactiver les mp\
--`/chatcommerce` ou `/cc` : envoyer un message dans le chat commerce (⏳ 15 minutes)\
--`/chatrecrutement` ou `/cr` : envoyer un message dans le chat recrutement (⏳ 15 minutes)\
--`/unsubscribe[recrutement/commerce/global]` : désactiver le chat recrutement/commerce/global\
--`/tags` : ouvrir le menu des tags
+-`/chatcommerce`ou `/cc`  : envoyer un message dans le chat commerce (⏳ 15 minutes)\
+-`/chatrecrutement`ou `/cr`  : envoyer un message dans le chat recrutement (⏳ 15 minutes)\
+-`/unscribe` \[recrutement/commerce/global] : désactiver le chat recrutement/commerce/global\
+-`/tags`: ouvrir le menu des tags
 
 ## 📜 Rangs & Grades
 
 <div align="center">
-  |     ⌨️ Commande     |                          ❔​ Utilisation                          | ⏳​ Cooldown |          📜​ Obtention         |
-  | :-----------------: | :--------------------------------------------------------------: | :---------: | :----------------------------: |
-  |   **`/pweather`**   |                   _Modifier la météo pour soi_                   |      ❌      |        Roturier / Arcane       |
-  |    **`/furnace`**   |                      _Cuire l'item en main_                      |   ⏳ 5 min   |         Serfs / Arcane         |
-  |     **`/craft`**    |                    _Ouvrir la table de craft_                    |      ❌      |         Paysan / Arcane        |
-  |   **`/condense`**   |               _Transformer les ressources en blocs_              |    ⏳ 10s    |        Apprenti / Arcane       |
-  |     **`/strip`**    |                 _Écorcer les bûches dans la main_                |   ⏳ 5 min   |        Apprenti / Arcane       |
-  |     **`/ptime`**    |                        _Changer le temps_                        |      ❌      |        Artisan / Arcane        |
-  |  **`/ptime reset`** |               _Remettre le temps actuel du serveur_              |      ❌      |        Artisan / Arcane        |
-  |    **`/candle`**    |                       _Allumer les bougies_                      |      ❌      |           Villageois           |
-  |     **`/sell`**     |                   _Vendre l'item dans la main_                   |      ❌      |         Écuyer / Arcane        |
-  | **`/condense all`** |   _Transformer toutes les ressources de l'inventaire en blocs_   |   ⏳ 5 min   | Architecte / Arcane ou Céleste |
-  |      **`/top`**     |                 _Téléporter à la dernière couche_                |      ❌      |       Bourgeois / Arcane       |
-  |  **`/stonecutter`** |                  _Ouvrir la tailleuse de pierre_                 |      ❌      |            Bourgeois           |
-  |  **`/furnace all`** |             _Cuire tous les items de son inventaire_             |     ⏳ 6h    |       Marchand / Céleste       |
-  |     **`/feed`**     |                           _Se nourrir_                           |    ⏳ 30s    |       Chevalier / Céleste      |
-  |   **`/concrete`**   |             _Transformer le béton en poudre en béton_            |   ⏳ 5 min   |            Chevalier           |
-  |     **`/heal`**     |                           _Se soigner_                           |   ⏳ 60 min  |        Maître / Mystique       |
-  |   **`/strip all`**  |              _Écorcer les bûches de son inventaire_              |     ⏳ 6h    |        Maître / Mystique       |
-  |    **`/repair`**    |                    _Réparer l'item de sa main_                   |   ⏳ 60 min  |         Baron / Céleste        |
-  |      **`/ec`**      |                       _Ouvrir l'enderchest_                      |      ❌      |       Marquis / Mystique       |
-  | **`/concrete all`** | _Transformer tout le béton en poudre de ton inventaire en béton_ |     ⏳ 1h    |        Baron / Mystique        |
-  |     **`/anvil`**    |                        _Ouvrir l'enclume_                        |      ❌      |          Duc / Céleste         |
-  |   **`/xpbottle`**   |                      _Créer des fioles d'XP_                     |      ❌      |      Gouverneur / Mystique     |
-  |     **`/back`**     |              _Se téléporter à son ancienne position_             |      ❌      |        Comte / Mystique        |
-  |   **`/sell all`**   |               _Vendre les items de son inventaire_               |      ❌      |        Prince / Mystique       |
-  |     **`/fire`**     |                     _Retirer l'effet de feu_                     |      ❌      |         Roi / Mystique         |
-  |  **`/repair all`**  |        _Réparer tous les outils vanilla de son inventaire_       |    ⏳ 24h    |       Seigneur / Mystique      |
-  | **`/fly`** (infini) |             _Voler (en ville pour le rang Empereur)_             |      ❌      |       Empereur / Mystique      |
-  |      **`/hat`**     |                   _Mettre un item sur sa tête_                   |      ❌      |            Mystique            |
+  |     ⌨️ Commande     |                                ❔​ Utilisation                               | ⏳​ Cooldown |     📜​ Obtention     |
+  | :-----------------: | :-------------------------------------------------------------------------: | :---------: | :-------------------: |
+  |   **`/pweather`**   |                         _Modifier la météo pour soi_                        |      ❌      |   Roturier / Arcane   |
+  |    **`/furnace`**   |                            _Cuire l'item en main_                           |   ⏳ 5 min   |     Serfs / Arcane    |
+  |     **`/craft`**    |                          _Ouvrir la table de craft_                         |      ❌      |    Paysan / Arcane    |
+  |   **`/condense`**   |                    _Transformer les ressources en blocs_                    |    ⏳ 10s    |   Apprenti / Arcane   |
+  |     **`/strip`**    |                      _Écorcer les bûches dans la main_                      |   ⏳ 5 min   |   Apprenti / Arcane   |
+  |     **`/ptime`**    |                              _Changer le temps_                             |      ❌      |    Artisan / Arcane   |
+  |  **`/ptime reset`** |                    _Remettre le temps actuel du serveur_                    |      ❌      |    Artisan / Arcane   |
+  |    **`/candle`**    |                            _Allumer les bougies_                            |      ❌      |       Villageois      |
+  |     **`/sell`**     |                         _Vendre l'item dans la main_                        |      ❌      |    Écuyer / Arcane    |
+  | **`/condense all`** |         _Transformer toutes les ressources de l'inventaire en blocs_        |   ⏳ 5 min   |  Architecte / Arcane  |
+  |      **`/top`**     |                      _Téléporter à la dernière couche_                      |      ❌      |   Bourgeois / Arcane  |
+  |  **`/stonecutter`** |                       _Ouvrir la tailleuse de pierre_                       |      ❌      |       Bourgeois       |
+  |  **`/furnace all`** |                   _Cuire tous les items de son inventaire_                  |     ⏳ 6h    |   Marchand / Céleste  |
+  |     **`/feed`**     |                                 _Se nourrir_                                |    ⏳ 30s    |  Chevalier / Céleste  |
+  |   **`/concrete`**   |              _Transformer le bloc de béton en poudre en béton_              |     ⏳ 5m    |       Chevalier       |
+  |     **`/heal`**     |                                 _Se soigner_                                |   ⏳ 60 min  |   Maître / Mystique   |
+  |   **`/strip all`**  |                    _Écorcer les bûches de son inventaire_                   |     ⏳ 6h    |   Maître / Mystique   |
+  |    **`/repair`**    |                         _Réparer l'item de sa main_                         |   ⏳ 60 min  |    Baron / Céleste    |
+  |      **`/ec`**      |                            _Ouvrir l'enderchest_                            |      ❌      |         Baron         |
+  | **`/concrete all`** | _Transformer tous les blocs de bétons en poudre de ton inventaire en béton_ |      1h     |   Marquis / Mystique  |
+  |     **`/anvil`**    |                              _Ouvrir l'enclume_                             |      ❌      |     Duc / Céleste     |
+  |   **`/xpbottle`**   |                           _Créer des fioles d'XP_                           |      ❌      | Gouverneur / Mystique |
+  |     **`/back`**     |                   _Se téléporter à son ancienne position_                   |      ❌      |    Comte / Mystique   |
+  |   **`/sell all`**   |                     _Vendre les items de son inventaire_                    |      ❌      |   Prince / Mystique   |
+  |     **`/fire`**     |                           _Retirer l'effet de feu_                          |      ❌      |     Roi / Mystique    |
+  |  **`/repair all`**  |             _Réparer tous les outils vanilla de son inventaire_             |    ⏳ 24h    |  Seigneur / Mystique  |
+  | **`/fly`** (infini) |                                    _Fly_                                    |      ❌      |  Empereur / Mystique  |
+  |      **`/hat`**     |                        _Mettre des items sur sa tête_                       |      ❌      |        Mystique       |
 </div>
 
 _Pour plus d'informations concernant les&#x20;_[_grades_](https://wiki.astralrealms.fr/store/grades)_&#x20;et les&#x20;_[_rangs_](https://wiki.astralrealms.fr/ranks/ranks)_, consulte leurs pages respectives._
 
 ## 🔒 Cadenas
 
--`/cadenas` : ouvrir le menu d'achat du cadenas _(250 Coins)_\
+-`/cadenas` : ouvrir le menu d'achat du cadenas\
 -`/pc add [pseudo]` : ajouter un joueur au coffre privé\
 -`/pc remove [pseudo]` : retirer un joueur du coffre privé\
 -`/pc list` : voir la liste des joueurs qui ont accès à un coffre privé
@@ -152,10 +178,7 @@ _Pour plus d'informations concernant les&#x20;_[_cadenas_](https://wiki.astralre
 
 ## ⚙️ Divers
 
--`/mailbox` : ouvrir la mailbox et récupérer les récompenses en attente\
+-`/mailbox` : ouvrir la mailbox\
 -`/emoji` : ouvrir le menu des emojis\
--`/hdb` : ouvrir le menu des têtes décoratives\
--`/hdb search [nom]` : chercher une tête par son nom anglais\
--`/garderobe` : prévisualiser les cosmétiques des caisses\
--`/discord` ou `/dc` : afficher le lien du discord du serveur\
--`/link` : lier son compte Minecraft à Discord
+-`/discord` ou `/dc` : discord du serveur\
+-`/link` : pour lier son compte MC à Discord
