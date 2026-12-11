@@ -36,7 +36,7 @@
             "group": "Autres",
             "pages": [
               "welcome/pillar",
-              "role-divers"
+              "welcome/roles"
             ]
           }
         ]
@@ -56,20 +56,20 @@
             "group": "Les villes",
             "pages": [
               "town/introduction",
-              "empires",
+              "town/empires",
               "town/roles",
               "town/members",
               "town/bank",
               "town/settings",
               "town/souszone",
-              "warps-teleporteurs",
+              "town/warps",
               "town/commande",
               "town/lock",
               "town/ase",
               "town/hdb"
             ]
           },
-          "smp"
+          "world/introduction"
         ]
       },
       {
@@ -84,18 +84,18 @@
               "class/firemage",
               "class/knight",
               "class/priest",
-              "pugiliste",
-              "archer"
+              "class/pugilist",
+              "class/archer"
             ]
           },
           {
             "item": "Donjons",
             "icon": "dungeon",
             "pages": [
-              "introduction",
+              "dungeon/introduction",
               "dungeon/creeper_forest",
               "dungeon/cactus_canyon",
-              "jungle-sinistre"
+              "dungeon/sinister_jungle"
             ]
           },
           {
@@ -105,7 +105,7 @@
               "tower/introduction",
               "tower/progress",
               "tower/mobs",
-              "artefacts"
+              "tower/artifacts"
             ]
           }
         ]
@@ -146,13 +146,13 @@
             "item": "Divers",
             "icon": "puzzle-piece",
             "pages": [
-              "les-familiers",
+              "other_fonctionnality/pets",
               "other_fonctionnality/pass",
               "other_fonctionnality/tags",
               "other_fonctionnality/collections",
               "other_fonctionnality/plushies",
               "other_fonctionnality/classements",
-              "les-parchemins"
+              "other_fonctionnality/scrolls"
             ]
           }
         ]
@@ -171,8 +171,8 @@
               "economy/ah",
               "economy/shops",
               "economy/rewards",
-              "other_fonctionnality/vote",
-              "other_fonctionnality/spawners"
+              "economy/vote",
+              "economy/spawners"
             ]
           },
           {
@@ -262,5 +262,59 @@
   },
   "background": {
     "decoration": "gradient"
-  }
+  },
+  "redirects": [
+    {
+      "source": "/introduction",
+      "destination": "/dungeon/introduction"
+    },
+    {
+      "source": "/jungle-sinistre",
+      "destination": "/dungeon/sinister_jungle"
+    },
+    {
+      "source": "/archer",
+      "destination": "/class/archer"
+    },
+    {
+      "source": "/pugiliste",
+      "destination": "/class/pugilist"
+    },
+    {
+      "source": "/artefacts",
+      "destination": "/tower/artifacts"
+    },
+    {
+      "source": "/empires",
+      "destination": "/town/empires"
+    },
+    {
+      "source": "/warps-teleporteurs",
+      "destination": "/town/warps"
+    },
+    {
+      "source": "/les-familiers",
+      "destination": "/other_fonctionnality/pets"
+    },
+    {
+      "source": "/les-parchemins",
+      "destination": "/other_fonctionnality/scrolls"
+    },
+    {
+      "source": "/role-divers",
+      "destination": "/welcome/roles"
+    },
+    {
+      "source": "/smp",
+      "destination": "/world/introduction"
+    },
+    {
+      "source": "/other_fonctionnality/vote",
+      "destination": "/economy/vote"
+    },
+    {
+      "source": "/other_fonctionnality/spawners",
+      "destination": "/economy/spawners"
+    }
+  ]
 }
