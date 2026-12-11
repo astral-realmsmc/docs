@@ -20,7 +20,7 @@ icon: keyboard
 -`/end` : téléporter dans la dimension ender\
 -`/rtp` : téléporter aléatoirement\
 -`/tpa ` : envoyer une demande de téléportation pour se téléporter à quelqu'un\
--`/tpahere` : envoyer une demande de téléportation pour téléporter à quelqu'un sur soi\
+-`/tpahere` : envoyer une demande de téléportation pour téléporter quelqu'un sur soi\
 -`/tpyes`: accepter la demande de téléportation\
 -`/tpno` : refuser la demande de téléportation\
 -`/sethome` 'nom' : créer un home\
@@ -29,7 +29,7 @@ icon: keyboard
 
 ## 🏠 Ville
 
--`/v create` : créer une ville\
+-`/v create [nom]` : créer une ville\
 -`/v disband` : supprimer la ville\
 -`/v info [nom]` : afficher les informations d'une ville\
 -`/v rename [nom]` : renommer la ville\
@@ -39,21 +39,22 @@ icon: keyboard
 -`/v accept` : accepter l'invitation\
 -`/v decline`: refuser l'invitation\
 -`/v spawn` ou `/vs` : se téléporter au point de spawn\
+-`/v setspawn` : définir le point de spawn de la ville à ta position\
 -`/v select` : sélectionner une ville\
 -`/v kick [pseudo]`: expulser un joueur de la ville\
 -`/v ban [pseudo]` : bannir un joueur de la ville\
 -`/v bans` : voir la liste des joueurs bannis de la ville\
 -`/v unban [pseudo]` : débannir un joueur de la ville\
 -`/v leave` : quitter la ville\
--`/v transfer [pseudo]` : transférer la priorité\
+-`/v transfer [pseudo]` : transférer la propriété\
 -`/v members` : ouvrir le menu des membres\
 -`/v online` : montrer les membres en ligne\
 -`/v chat` : activer/désactiver le chat de ville\
--`/v claim` : claim le chunk\
--`/v autoclaim` : claim automatiquement les chunks où l'on se situe\
--`/v unclaim` : unclaim le chunk\
+-`/v claim` : revendiquer le chunk\
+-`/v autoclaim` : revendiquer automatiquement les chunks où l'on se situe\
+-`/v unclaim` : libérer le chunk\
 -`/v settings` : ouvrir le menu des paramètres\
--`/v view` : visualiser les claims et sous zone\
+-`/v view` : visualiser les claims et sous-zones\
 -`/v roles` : ouvrir le menu des rôles\
 -`/v broadcast` : faire une annonce dans la ville\
 -`/v motd` : modifier le message d'arrivée dans la ville\
@@ -64,21 +65,24 @@ icon: keyboard
 -`/vw info [nom]` : redirige vers le menu `/v info [nom de la ville]`\
 -`/v bank` : ouvrir la banque de la ville sélectionnée\
 -`/v balance`: avoir le solde de sa ville\
--`/v deposit` : déposer de l'argent\
--`/v withdraw` : retirer de l'argent\
--`/v zone` : ouvrir le menu des sous zones\
--`/v zone create` : crée une sous zone\
--`/v zone invite [nom de la sous zone] [pseudo]` : inviter un joueur dans la sous zone\
--`/v zone kick  [nom de la sous zone] [pseudo]` : expulser un joueur de la sous zone\
--`/v zone delete [nom de la sous zone]` : supprimer la sous zone
+-`/v deposit [montant]` : déposer de l'argent\
+-`/v withdraw [montant]` : retirer de l'argent\
+-`/v zone` : ouvrir le menu des sous-zones\
+-`/v zone create` : créer une sous-zone\
+-`/v zone invite [nom de la sous zone] [pseudo]` : inviter un joueur dans la sous-zone\
+-`/v zone kick  [nom de la sous zone] [pseudo]` : expulser un joueur de la sous-zone\
+-`/v zone delete [nom de la sous zone]` : supprimer la sous-zone\
+-`/v locations` : ouvrir la liste des sous-zones que tu loues\
+-`/v locations invite [pseudo]` : inviter un joueur dans la sous-zone que tu loues\
+-`/v locations kick [pseudo]` : retirer un invité de la sous-zone que tu loues
 
 _Pour plus d'informations concernant les&#x20;_[_villes_](https://wiki.astralrealms.fr/town/introduction)_, consulte la page dédiée._
 
-## 🗼Tour dimensionnelle & Donjon
+## 🗼 Tour dimensionnelle & Donjon
 
 ### Commandes communes
 
--`/party create` : Créer un groupe\
+-`/party create` : créer un groupe\
 -`/party invite` \[pseudo] : inviter un joueur dans son groupe\
 -`/party accept` : accepter l'invitation\
 -`/party decline` : refuser l'invitation\
@@ -97,14 +101,14 @@ _Pour plus d'informations concernant la&#x20;_[_tour dimensionnelle_](https://wi
 -`/donjon` : ouvrir le menu des équipements\
 -`/unstuck` : se débloquer d'un endroit
 
-_Pour plus d'informations concernant les&#x20;_[_Donjons_](https://wiki.astralrealms.fr/dungeon/introduction)_, consulte la page dédiée._
+_Pour plus d'informations concernant les&#x20;_[_Donjons_](https://wiki.astralrealms.fr/introduction)_, consulte la page dédiée._
 
-## 💵 Economie
+## 💵 Économie
 
 -`/money` : voir son solde\
 -`/baltop` : voir le classement top 10\
 -`/pay` \[pseudo] \[montant] : payer un joueur\
--`/ah` : ouvrir le menu de l'ah\
+-`/ah` : ouvrir le menu de l'HDV\
 -`/ah sell` \[prix] \[quantité] : vendre l'item de sa main
 
 ## 💪 Progression
@@ -112,10 +116,10 @@ _Pour plus d'informations concernant les&#x20;_[_Donjons_](https://wiki.astralre
 -`/rang` : ouvrir le menu des rangs\
 -`/missions` _\[eco/farmer/fisherman/hunter/jobs-level/lumberjack/miner/other/player-level]_ : ouvrir le menu des missions pour une catégorie spécifique\
 -`/metier` ou `/jobs` : ouvrir le menu des métiers\
--`/jobs claim` : récupérer les récompenses disponibles des niveaux de métier\`
+-`/jobs claim` : récupérer les récompenses disponibles des niveaux de métier\
 -`/parchemins` : ouvrir le menu des parchemins, permettant de voir les récompenses pour chaque rareté\
 -`/rewards` : ouvrir le menu des récompenses journalières et des temps de jeu\
--`/votes` :  ouvrir le menu des votes
+-`/votes` :  ouvrir le menu des votes\
 -`/recipes` ou `/recettes`: ouvrir le menu des recettes
 
 ## 🎤 Social
@@ -133,12 +137,12 @@ _Pour plus d'informations concernant les&#x20;_[_Donjons_](https://wiki.astralre
 ## 📜 Rangs & Grades
 
 <div align="center">
-  |     ⌨️ Commande     |                                ❔​ Utilisation                               | ⏳​ Cooldown |     📜​ Obtention     |
+  |     ⌨️ Commande     |                                ❔​ Utilisation                               | ⏳​ Temps de recharge |     📜​ Obtention     |
   | :-----------------: | :-------------------------------------------------------------------------: | :---------: | :-------------------: |
   |   **`/pweather`**   |                         _Modifier la météo pour soi_                        |      ❌      |   Roturier / Arcane   |
   |    **`/furnace`**   |                            _Cuire l'item en main_                           |   ⏳ 5 min   |     Serfs / Arcane    |
   |     **`/craft`**    |                          _Ouvrir la table de craft_                         |      ❌      |    Paysan / Arcane    |
-  |   **`/condense`**   |                    _Transformer les ressources en blocs_                    |    ⏳ 10s    |   Apprenti / Arcane   |
+  |   **`/condense`**   |                    _Transformer les ressources en blocs_                    |    ⏳ 10 s   |   Apprenti / Arcane   |
   |     **`/strip`**    |                      _Écorcer les bûches dans la main_                      |   ⏳ 5 min   |   Apprenti / Arcane   |
   |     **`/ptime`**    |                              _Changer le temps_                             |      ❌      |    Artisan / Arcane   |
   |  **`/ptime reset`** |                    _Remettre le temps actuel du serveur_                    |      ❌      |    Artisan / Arcane   |
@@ -147,20 +151,20 @@ _Pour plus d'informations concernant les&#x20;_[_Donjons_](https://wiki.astralre
   | **`/condense all`** |         _Transformer toutes les ressources de l'inventaire en blocs_        |   ⏳ 5 min   |  Architecte / Arcane  |
   |      **`/top`**     |                      _Téléporter à la dernière couche_                      |      ❌      |   Bourgeois / Arcane  |
   |  **`/stonecutter`** |                       _Ouvrir la tailleuse de pierre_                       |      ❌      |       Bourgeois       |
-  |  **`/furnace all`** |                   _Cuire tous les items de son inventaire_                  |     ⏳ 6h    |   Marchand / Céleste  |
-  |     **`/feed`**     |                                 _Se nourrir_                                |    ⏳ 30s    |  Chevalier / Céleste  |
-  |   **`/concrete`**   |              _Transformer le bloc de béton en poudre en béton_              |     ⏳ 5m    |       Chevalier       |
+  |  **`/furnace all`** |                   _Cuire tous les items de son inventaire_                  |     ⏳ 6 h   |   Marchand / Céleste  |
+  |     **`/feed`**     |                                 _Se nourrir_                                |    ⏳ 30 s   |  Chevalier / Céleste  |
+  |   **`/concrete`**   |              _Transformer le bloc de béton en poudre en béton_              |     ⏳ 5 min |       Chevalier       |
   |     **`/heal`**     |                                 _Se soigner_                                |   ⏳ 60 min  |   Maître / Mystique   |
-  |   **`/strip all`**  |                    _Écorcer les bûches de son inventaire_                   |     ⏳ 6h    |   Maître / Mystique   |
+  |   **`/strip all`**  |                    _Écorcer les bûches de son inventaire_                   |     ⏳ 6 h   |   Maître / Mystique   |
   |    **`/repair`**    |                         _Réparer l'item de sa main_                         |   ⏳ 60 min  |    Baron / Céleste    |
   |      **`/ec`**      |                            _Ouvrir l'enderchest_                            |      ❌      |         Baron         |
-  | **`/concrete all`** | _Transformer tous les blocs de bétons en poudre de ton inventaire en béton_ |      1h     |   Marquis / Mystique  |
+  | **`/concrete all`** | _Transformer tous les blocs de béton en poudre de ton inventaire en béton_ |    ⏳ 1 h   |   Marquis / Mystique  |
   |     **`/anvil`**    |                              _Ouvrir l'enclume_                             |      ❌      |     Duc / Céleste     |
   |   **`/xpbottle`**   |                           _Créer des fioles d'XP_                           |      ❌      | Gouverneur / Mystique |
   |     **`/back`**     |                   _Se téléporter à son ancienne position_                   |      ❌      |    Comte / Mystique   |
   |   **`/sell all`**   |                     _Vendre les items de son inventaire_                    |      ❌      |   Prince / Mystique   |
   |     **`/fire`**     |                           _Retirer l'effet de feu_                          |      ❌      |     Roi / Mystique    |
-  |  **`/repair all`**  |             _Réparer tous les outils vanilla de son inventaire_             |    ⏳ 24h    |  Seigneur / Mystique  |
+  |  **`/repair all`**  |             _Réparer tous les outils vanilla de son inventaire_             |    ⏳ 24 h   |  Seigneur / Mystique  |
   | **`/fly`** (infini) |                                    _Fly_                                    |      ❌      |  Empereur / Mystique  |
   |      **`/hat`**     |                        _Mettre des items sur sa tête_                       |      ❌      |        Mystique       |
 </div>

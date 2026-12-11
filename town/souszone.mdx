@@ -1,12 +1,12 @@
 ---
-title: Sous-zone & locations
-description: Tout savoir sur les sous zones
+title: Sous-zones & locations
+description: Tout savoir sur les sous-zones
 icon: building
 ---
 
 <Steps>
   <Step title="🗺️ Menu des sous-zones">
-    Fais `/v zone` et ça t'ouvrira un menu. Tu y trouveras toutes les zones déjà existantes mais tu pourras aussi en créer de nouvelle.
+    Fais `/v zone` et ça t'ouvrira un menu. Tu y trouveras toutes les zones déjà existantes mais tu pourras aussi en créer de nouvelles.
 
     <img src="/images/ville/zone/menu_sous_zone.png" alt="Interface du /v zone" className="mx-auto" />
 
@@ -26,11 +26,11 @@ icon: building
 
     Cela te demandera de sélectionner le premier coin de la sous-zone. Tu pourras prévisualiser la sous-zone avec des particules blanches lors de la sélection.
 
-    <img src="/images/ville/zone/création_sous_zone.png" alt="Prévisualisation sous zone" className="mx-auto" />
+    <img src="/images/ville/zone/création_sous_zone.png" alt="Prévisualisation sous-zone" className="mx-auto" />
 
     Tu sélectionneras le second coin de la sous-zone et un menu sera ouvert.
 
-    <img src="/images/ville/zone/menu_création_sous_zone.png" alt="Menu création de sous zone" className="mx-auto" />
+    <img src="/images/ville/zone/menu_création_sous_zone.png" alt="Menu création de sous-zone" className="mx-auto" />
 
     - **🔵 Bleu**\
       ➜ Nom de la sous-zone.
@@ -39,26 +39,26 @@ icon: building
       ➜ Description de la sous-zone.
 
     - **🟢 Vert**\
-      ➜ Cette fonctionnalité te permet de synchroniser les paramètres de la ville avec celle de ta sous-zone.
+      ➜ Cette fonctionnalité te permet de synchroniser les paramètres de la ville avec ceux de ta sous-zone.
 
-    Après avoir fait **"confirmer"**, ta sous-zone sera crée.
+    Après avoir fait **"confirmer"**, ta sous-zone sera créée.
 
-    <img src="/images/ville/zone/message_sous_zone_crée.png" alt="Message création de sous zone" className="mx-auto" />
+    <img src="/images/ville/zone/message_sous_zone_crée.png" alt="Message création de sous-zone" className="mx-auto" />
   </Step>
 
   <Step title="🧱 Sous-zone ">
-    Lorsque ta sous-zone est créée, et que tu iras dans le menu sous-zone et que tu glisseras ta souris sur l'icône de celle-ci, tu pourras voir les coordonnées de cette dernière.
+    Une fois ta sous-zone créée, ouvre le menu des sous-zones et passe ta souris sur son icône : tu verras ses coordonnées.
 
-    <img src="/images/ville/zone/sous_zone_crée.png" alt="Message création de sous zone" className="mx-auto" />
+    <img src="/images/ville/zone/sous_zone_crée.png" alt="Message création de sous-zone" className="mx-auto" />
 
-    🚧 Tu peux voir les bordures de ta sous zone (en bleu) avec la commande **/v view**.\
+    🚧 Tu peux voir les bordures de ta sous-zone (en bleu) avec la commande **/v view**.\
     _Attention, cela nécessite d'activer les particules dans les options._
 
-    <img src="/images/ville/zone/vview_souszone.png" alt="Message création de sous zone" className="mx-auto" />
+    <img src="/images/ville/zone/vview_souszone.png" alt="Message création de sous-zone" className="mx-auto" />
   </Step>
 
   <Step title="⚙️ Personnalise ta sous-zone">
-    La commande principale pour **interagir avec les paramètres** de ta sous zone est la commande `/ville zone` puis tu sélectionnes la sous-zone que tu souhaites personnaliser.
+    La commande principale pour **interagir avec les paramètres** de ta sous-zone est la commande `/ville zone` puis tu sélectionnes la sous-zone que tu souhaites personnaliser.
 
     Dans le menu de la sous-zone, trois options principales sont présentes :
 
@@ -67,7 +67,7 @@ icon: building
     - <Icon icon="gear" size={16} /> [Paramètres](https://wiki.astralrealms.fr/town/settings) (La redstone)
 
     <Danger>
-      Si tu as décidé de synchroniser les paramètres de la ville avec celle de la sous-zone, au lieu qu'il y ait de la redstone pour les paramètres, tu auras une barrière invisible.
+      Si tu as décidé de synchroniser les paramètres de la ville avec ceux de la sous-zone, au lieu qu'il y ait de la redstone pour les paramètres, tu auras une barrière invisible.
     </Danger>
 
     <img src="/images/ville/zone/menu_sous_zone_zone.png" alt="Interface de la commande /ville" className="mx-auto" />
@@ -84,47 +84,47 @@ icon: building
     - Les membres de la ville sont d'office dans la zone.
     - Inviter un joueur -> **/ville zone invite \[nom de la zone] \<pseudonyme>**
     - Exclure un joueur -> **/ville zone kick \[nom de la zone] \<pseudonyme>**
-    - Supprimer une zone -> **/ville zone disband \[nom de la zone]**
+    - Supprimer une zone -> **/ville zone delete \[nom de la zone]**
   </Step>
 </Steps>
 
-### Locations (côté loueur)
+### Location (côté loueur)
 
 <Steps>
-  <Step title="🔑Transforme ta sous zone en location🔑 ">
-    Rends toi dans le menu d'une sous zone que tu veux louer. Clique sur la clé.
+  <Step title="🔑 Transforme ta sous-zone en location 🔑">
+    Rends-toi dans le menu d'une sous-zone que tu veux louer. Clique sur la clé.
 
     <img src="/images/a-14-2815d845.png" width="515" align="center" />
   </Step>
 
-  <Step title="💵Définis le prix, la durée et les joueurs invitables💵 ">
+  <Step title="💵 Définis le prix, la durée et les joueurs invitables 💵">
     - Mets le prix que tu souhaites, tant qu'il est supérieur à 0.
     - Mets la durée d'une période.&#x20;
       - j (jours) ; h (heures) ; m (minutes)
     - Indique la durée maximale d'une location
-    - Joueurs invitables : lorsqu'un joueur loue ta sous zone, il peut inviter X personnes.
+    - Joueurs invitables : lorsqu'un joueur loue ta sous-zone, il peut inviter X personnes.
 
     <Danger>
-      Si tu mets plusieurs joueurs invitables, tu ne recevras **qu'une seule fois&#x20;**&#x6C;e revenue de la sous zone.
+      Si tu mets plusieurs joueurs invitables, tu ne recevras **qu'une seule fois&#x20;**&#x6C;e revenu de la sous-zone.
     </Danger>
   </Step>
 
   <Step title="📋 Informations diverses 📋">
-    1. Lorsque ta sous-zone est louée, tu ne peux modifier uniquement les permissions du rôle Locataire. Tu ne peux pas ni modifier la taille de la sous-zone, ni le prix de la location.
-    2. Cependant, tu peux mettre fin à la location de la sous zone. Rends toi dans la sous-zone qui est louée,  va sur la clé et tu pourras alors **rompre** la location et rembourser le temps restant.
+    1. Lorsque ta sous-zone est louée, tu ne peux modifier que les permissions du rôle Locataire. Tu ne peux modifier ni la taille de la sous-zone, ni le prix de la location.
+    2. Cependant, tu peux mettre fin à la location de la sous-zone. Rends-toi dans la sous-zone qui est louée, va sur la clé et tu pourras alors **rompre** la location et rembourser le temps restant.
   </Step>
 </Steps>
 
 ### Location (côté locataire)
 
 <Steps>
-  <Step title="🔑Loue une sous-zone🔑">
-    Pour louer une sous-zone, il faut être à proximité de celle-ci. Rends toi dans le /v info \<nom de la ville> et clique sur la location que tu souhaites avoir.
+  <Step title="🔑 Loue une sous-zone 🔑">
+    Pour louer une sous-zone, tu dois te trouver à proximité de celle-ci : la location ne peut pas se faire à distance. Sur place, ouvre le `/v info <nom de la ville>` et clique sur la location que tu souhaites avoir.
   </Step>
 
-  <Step title="📨Invite tes amis📨 ">
+  <Step title="📨 Invite tes amis 📨">
     Lorsque la sous-zone te le permet, tu peux inviter des personnes dans ta location.&#x20;
 
-    _Tu peux bien évidemment les kick si tu le souhaites via le /v locations_
+    _Tu peux bien évidemment les expulser si tu le souhaites via le `/v locations`._
   </Step>
 </Steps>
