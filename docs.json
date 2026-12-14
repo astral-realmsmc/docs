@@ -12,6 +12,60 @@
     "dark": "/logo/logo-white.png"
   },
   "favicon": "/favicon.ico",
+  "redirects": [
+    {
+      "source": "/introduction",
+      "destination": "/dungeon/introduction"
+    },
+    {
+      "source": "/jungle-sinistre",
+      "destination": "/dungeon/sinister_jungle"
+    },
+    {
+      "source": "/archer",
+      "destination": "/class/archer"
+    },
+    {
+      "source": "/pugiliste",
+      "destination": "/class/pugilist"
+    },
+    {
+      "source": "/artefacts",
+      "destination": "/tower/artifacts"
+    },
+    {
+      "source": "/empires",
+      "destination": "/town/empires"
+    },
+    {
+      "source": "/warps-teleporteurs",
+      "destination": "/town/warps"
+    },
+    {
+      "source": "/les-familiers",
+      "destination": "/other_fonctionnality/pets"
+    },
+    {
+      "source": "/les-parchemins",
+      "destination": "/other_fonctionnality/scrolls"
+    },
+    {
+      "source": "/role-divers",
+      "destination": "/welcome/roles"
+    },
+    {
+      "source": "/smp",
+      "destination": "/world/introduction"
+    },
+    {
+      "source": "/other_fonctionnality/vote",
+      "destination": "/economy/vote"
+    },
+    {
+      "source": "/other_fonctionnality/spawners",
+      "destination": "/economy/spawners"
+    }
+  ],
   "navigation": {
     "tabs": [
       {
@@ -190,9 +244,25 @@
           {
             "item": "Évènements",
             "icon": "calendar-star",
+            "pages": []
+          }
+        ]
+      },
+      {
+        "tab": "Évènement",
+        "icon": "party-horn",
+        "groups": [
+          {
+            "group": "Permanent",
             "pages": [
-              "events/voteparty",
-              "events/encheres"
+              "events/encheres",
+              "events/voteparty"
+            ]
+          },
+          {
+            "group": "Temporaire",
+            "pages": [
+              "givre-coeur"
             ]
           }
         ]
@@ -262,59 +332,5 @@
   },
   "background": {
     "decoration": "gradient"
-  },
-  "redirects": [
-    {
-      "source": "/introduction",
-      "destination": "/dungeon/introduction"
-    },
-    {
-      "source": "/jungle-sinistre",
-      "destination": "/dungeon/sinister_jungle"
-    },
-    {
-      "source": "/archer",
-      "destination": "/class/archer"
-    },
-    {
-      "source": "/pugiliste",
-      "destination": "/class/pugilist"
-    },
-    {
-      "source": "/artefacts",
-      "destination": "/tower/artifacts"
-    },
-    {
-      "source": "/empires",
-      "destination": "/town/empires"
-    },
-    {
-      "source": "/warps-teleporteurs",
-      "destination": "/town/warps"
-    },
-    {
-      "source": "/les-familiers",
-      "destination": "/other_fonctionnality/pets"
-    },
-    {
-      "source": "/les-parchemins",
-      "destination": "/other_fonctionnality/scrolls"
-    },
-    {
-      "source": "/role-divers",
-      "destination": "/welcome/roles"
-    },
-    {
-      "source": "/smp",
-      "destination": "/world/introduction"
-    },
-    {
-      "source": "/other_fonctionnality/vote",
-      "destination": "/economy/vote"
-    },
-    {
-      "source": "/other_fonctionnality/spawners",
-      "destination": "/economy/spawners"
-    }
-  ]
+  }
 }
