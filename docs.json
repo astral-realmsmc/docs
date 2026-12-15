@@ -275,9 +275,9 @@
             "group": "Autres fonctionnalités",
             "pages": [
               "other_fonctionnality/commands",
+              "other_fonctionnality/settings",
               "other_fonctionnality/mailbox",
               "other_fonctionnality/crafts",
-              "les-parametres",
               "other_fonctionnality/parrainages",
               "other_fonctionnality/fournitures",
               "other_fonctionnality/voicechat"
