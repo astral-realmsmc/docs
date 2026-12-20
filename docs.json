@@ -98,9 +98,9 @@
       },
       {
         "tab": "SMP",
-        "groups": [
+        "menu": [
           {
-            "group": "Les dimensions",
+            "item": "Les dimensions",
             "pages": [
               "world/spawn",
               "world/world",
@@ -108,7 +108,7 @@
             ]
           },
           {
-            "group": "Les villes",
+            "item": "Les villes",
             "pages": [
               "town/introduction",
               "town/empires",
