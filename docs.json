@@ -75,7 +75,8 @@
           {
             "group": "Demarrage",
             "pages": [
-              "welcome/start"
+              "welcome/start",
+              "faq"
             ]
           },
           {
@@ -100,19 +101,6 @@
         "groups": [
           {
             "group": "Les dimensions",
-            "pages": []
-          },
-          {
-            "group": "Les villes",
-            "pages": []
-          }
-        ]
-      },
-      {
-        "tab": "SMP",
-        "menu": [
-          {
-            "item": "Les dimensions",
             "pages": [
               "world/spawn",
               "world/world",
@@ -120,21 +108,20 @@
             ]
           },
           {
-            "item": "Les villes",
+            "group": "Les villes",
             "pages": [
               "town/introduction",
               "town/empires",
               "town/roles",
-              "town/settings",
               "town/members",
               "town/bank",
-              "town/hdb",
-              "town/ase",
-              "town/lock",
+              "town/settings",
               "town/souszone",
-              "town/commande",
               "town/warps",
-              "world/introduction"
+              "town/commande",
+              "town/lock",
+              "town/ase",
+              "town/hdb"
             ]
           }
         ]
