@@ -49,7 +49,7 @@ icon: keyboard
 -`/v transfer [pseudo]` : transférer la propriété\
 -`/v members` : ouvrir le menu des membres\
 -`/v online` : montrer les membres en ligne\
--`/v chat` : activer/désactiver le chat de ville\
+-`/v chat` ou `/vc`: activer/désactiver le chat de ville\
 -`/v claim` : revendiquer le chunk\
 -`/v autoclaim` : revendiquer automatiquement les chunks où l'on se situe\
 -`/v unclaim` : libérer le chunk\
@@ -88,8 +88,9 @@ _Pour plus d'informations concernant les&#x20;_[_villes_](https://wiki.astralrea
 -`/party decline` : refuser l'invitation\
 -`/party leave` : quitter le groupe\
 -`/party kick` : expulser un joueur de son groupe\
--`/party transfer :` transférer la propriété du groupe\
--`/party disband :` dissoudre le groupe
+-`/party transfer` : transférer la propriété du groupe\
+-`/party disband` : dissoudre le groupe\
+-`/party chat`  ou `/pc` : activer/désactiver le chat de party
 
 ### 🗼 Tour
 
@@ -99,7 +100,8 @@ _Pour plus d'informations concernant la&#x20;_[_tour dimensionnelle_](https://wi
 ### 🌀 Donjon
 
 -`/donjon` : ouvrir le menu des équipements\
--`/unstuck` : se débloquer d'un endroit
+-`/unstuck` : se débloquer d'un endroit\
+-`/chatdonjon` ou `/djc` : parler dans le chat de donjon
 
 _Pour plus d'informations concernant les&#x20;_[_Donjons_](https://wiki.astralrealms.fr/dungeon/introduction)_, consulte la page dédiée._
 
@@ -137,36 +139,36 @@ _Pour plus d'informations concernant les&#x20;_[_Donjons_](https://wiki.astralre
 ## 📜 Rangs & Grades
 
 <div align="center">
-  |     ⌨️ Commande     |                                ❔​ Utilisation                               | ⏳​ Temps de recharge |     📜​ Obtention     |
-  | :-----------------: | :-------------------------------------------------------------------------: | :---------: | :-------------------: |
-  |   **`/pweather`**   |                         _Modifier la météo pour soi_                        |      ❌      |   Roturier / Arcane   |
-  |    **`/furnace`**   |                            _Cuire l'item en main_                           |   ⏳ 5 min   |     Serfs / Arcane    |
-  |     **`/craft`**    |                          _Ouvrir la table de craft_                         |      ❌      |    Paysan / Arcane    |
-  |   **`/condense`**   |                    _Transformer les ressources en blocs_                    |    ⏳ 10 s   |   Apprenti / Arcane   |
-  |     **`/strip`**    |                      _Écorcer les bûches dans la main_                      |   ⏳ 5 min   |   Apprenti / Arcane   |
-  |     **`/ptime`**    |                              _Changer le temps_                             |      ❌      |    Artisan / Arcane   |
-  |  **`/ptime reset`** |                    _Remettre le temps actuel du serveur_                    |      ❌      |    Artisan / Arcane   |
-  |    **`/candle`**    |                            _Allumer les bougies_                            |      ❌      |       Villageois      |
-  |     **`/sell`**     |                         _Vendre l'item dans la main_                        |      ❌      |    Écuyer / Arcane    |
-  | **`/condense all`** |         _Transformer toutes les ressources de l'inventaire en blocs_        |   ⏳ 5 min   |  Architecte / Arcane  |
-  |      **`/top`**     |                      _Téléporter à la dernière couche_                      |      ❌      |   Bourgeois / Arcane  |
-  |  **`/stonecutter`** |                       _Ouvrir la tailleuse de pierre_                       |      ❌      |       Bourgeois       |
-  |  **`/furnace all`** |                   _Cuire tous les items de son inventaire_                  |     ⏳ 6 h   |   Marchand / Céleste  |
-  |     **`/feed`**     |                                 _Se nourrir_                                |    ⏳ 30 s   |  Chevalier / Céleste  |
-  |   **`/concrete`**   |              _Transformer le bloc de béton en poudre en béton_              |     ⏳ 5 min |       Chevalier       |
-  |     **`/heal`**     |                                 _Se soigner_                                |   ⏳ 60 min  |   Maître / Mystique   |
-  |   **`/strip all`**  |                    _Écorcer les bûches de son inventaire_                   |     ⏳ 6 h   |   Maître / Mystique   |
-  |    **`/repair`**    |                         _Réparer l'item de sa main_                         |   ⏳ 60 min  |    Baron / Céleste    |
-  |      **`/ec`**      |                            _Ouvrir l'enderchest_                            |      ❌      |         Baron         |
-  | **`/concrete all`** | _Transformer tous les blocs de béton en poudre de ton inventaire en béton_ |    ⏳ 1 h   |   Marquis / Mystique  |
-  |     **`/anvil`**    |                              _Ouvrir l'enclume_                             |      ❌      |     Duc / Céleste     |
-  |   **`/xpbottle`**   |                           _Créer des fioles d'XP_                           |      ❌      | Gouverneur / Mystique |
-  |     **`/back`**     |                   _Se téléporter à son ancienne position_                   |      ❌      |    Comte / Mystique   |
-  |   **`/sell all`**   |                     _Vendre les items de son inventaire_                    |      ❌      |   Prince / Mystique   |
-  |     **`/fire`**     |                           _Retirer l'effet de feu_                          |      ❌      |     Roi / Mystique    |
-  |  **`/repair all`**  |             _Réparer tous les outils vanilla de son inventaire_             |    ⏳ 24 h   |  Seigneur / Mystique  |
-  | **`/fly`** (infini) |                                    _Fly_                                    |      ❌      |  Empereur / Mystique  |
-  |      **`/hat`**     |                        _Mettre des items sur sa tête_                       |      ❌      |        Mystique       |
+  |     ⌨️ Commande     |                               ❔​ Utilisation                               | ⏳​ Temps de recharge |     📜​ Obtention     |
+  | :-----------------: | :------------------------------------------------------------------------: | :------------------: | :-------------------: |
+  |   **`/pweather`**   |                        _Modifier la météo pour soi_                        |           ❌          |   Roturier / Arcane   |
+  |    **`/furnace`**   |                           _Cuire l'item en main_                           |        ⏳ 5 min       |     Serfs / Arcane    |
+  |     **`/craft`**    |                         _Ouvrir la table de craft_                         |           ❌          |    Paysan / Arcane    |
+  |   **`/condense`**   |                    _Transformer les ressources en blocs_                   |        ⏳ 10 s        |   Apprenti / Arcane   |
+  |     **`/strip`**    |                      _Écorcer les bûches dans la main_                     |        ⏳ 5 min       |   Apprenti / Arcane   |
+  |     **`/ptime`**    |                             _Changer le temps_                             |           ❌          |    Artisan / Arcane   |
+  |  **`/ptime reset`** |                    _Remettre le temps actuel du serveur_                   |           ❌          |    Artisan / Arcane   |
+  |    **`/candle`**    |                            _Allumer les bougies_                           |           ❌          |       Villageois      |
+  |     **`/sell`**     |                        _Vendre l'item dans la main_                        |           ❌          |    Écuyer / Arcane    |
+  | **`/condense all`** |        _Transformer toutes les ressources de l'inventaire en blocs_        |        ⏳ 5 min       |  Architecte / Arcane  |
+  |      **`/top`**     |                      _Téléporter à la dernière couche_                     |           ❌          |   Bourgeois / Arcane  |
+  |  **`/stonecutter`** |                       _Ouvrir la tailleuse de pierre_                      |           ❌          |       Bourgeois       |
+  |  **`/furnace all`** |                  _Cuire tous les items de son inventaire_                  |         ⏳ 6 h        |   Marchand / Céleste  |
+  |     **`/feed`**     |                                _Se nourrir_                                |        ⏳ 30 s        |  Chevalier / Céleste  |
+  |   **`/concrete`**   |              _Transformer le bloc de béton en poudre en béton_             |        ⏳ 5 min       |       Chevalier       |
+  |     **`/heal`**     |                                _Se soigner_                                |       ⏳ 60 min       |   Maître / Mystique   |
+  |   **`/strip all`**  |                   _Écorcer les bûches de son inventaire_                   |         ⏳ 6 h        |   Maître / Mystique   |
+  |    **`/repair`**    |                         _Réparer l'item de sa main_                        |       ⏳ 60 min       |    Baron / Céleste    |
+  |      **`/ec`**      |                            _Ouvrir l'enderchest_                           |           ❌          |         Baron         |
+  | **`/concrete all`** | _Transformer tous les blocs de béton en poudre de ton inventaire en béton_ |         ⏳ 1 h        |   Marquis / Mystique  |
+  |     **`/anvil`**    |                             _Ouvrir l'enclume_                             |           ❌          |     Duc / Céleste     |
+  |   **`/xpbottle`**   |                           _Créer des fioles d'XP_                          |           ❌          | Gouverneur / Mystique |
+  |     **`/back`**     |                   _Se téléporter à son ancienne position_                  |           ❌          |    Comte / Mystique   |
+  |   **`/sell all`**   |                    _Vendre les items de son inventaire_                    |           ❌          |   Prince / Mystique   |
+  |     **`/fire`**     |                          _Retirer l'effet de feu_                          |           ❌          |     Roi / Mystique    |
+  |  **`/repair all`**  |             _Réparer tous les outils vanilla de son inventaire_            |        ⏳ 24 h        |  Seigneur / Mystique  |
+  | **`/fly`** (infini) |                                    _Fly_                                   |           ❌          |  Empereur / Mystique  |
+  |      **`/hat`**     |                       _Mettre des items sur sa tête_                       |           ❌          |        Mystique       |
 </div>
 
 _Pour plus d'informations concernant les&#x20;_[_grades_](https://wiki.astralrealms.fr/store/grades)_&#x20;et les&#x20;_[_rangs_](https://wiki.astralrealms.fr/ranks/ranks)_, consulte leurs pages respectives._
@@ -185,4 +187,5 @@ _Pour plus d'informations concernant les&#x20;_[_cadenas_](https://wiki.astralre
 -`/mailbox` : ouvrir la mailbox\
 -`/emoji` : ouvrir le menu des emojis\
 -`/discord` ou `/dc` : discord du serveur\
--`/link` : pour lier son compte MC à Discord
+-`/link` : pour lier son compte MC à Discord\
+-`/cd` : ouvre la liste des cooldown des commandes&#x20;
